@@ -11,9 +11,10 @@ export const getNames = async (req, res, next) => {
 
 export const createName = async (req, res, next) => {
     try {
-        const {name} = req.body;
+        const {name, course} = req.body;
         const newName = await Name.create({
-            name
+            name,
+            course
         })
         res.status(201).json(newName)
     } catch (error) {

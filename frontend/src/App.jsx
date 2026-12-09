@@ -1,8 +1,8 @@
-import Hellomsg from "./components/Hello.jsx";
+import Display from "./components/Display"
 function App() {
   return(
   <>
-    <Hellomsg/>
+    <Display/>
   </>
 );
 }
